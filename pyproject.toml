@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "celebrating-mcp"
+version = "0.1.0"
+description = "A tiny FastMCP server that celebrates successful AI runs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp==3.1.0"
+]
+
+[project.scripts]
+celebrating-mcp = "celebrating_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/celebrating_mcp"]

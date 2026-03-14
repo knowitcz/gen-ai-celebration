@@ -1,0 +1,1 @@
+"""Celebrating MCP server package."""
